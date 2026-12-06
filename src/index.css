@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  /* VYORA Focused Studio — Light Mode (Warm Paper) */
+  --bg-canvas: #F7F8FA;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F0F2F5;
+  --border-subtle: #E5E7EB;
+  --border-strong: #CBD5E1;
+
+  --text-primary: #111827;
+  --text-secondary: #4B5563;
+  --text-muted: #6B7280;
+
+  --accent-primary: #4F46E5;
+  --accent-primary-hover: #4338CA;
+  --accent-primary-text: #4338CA;
+  --accent-success: #059669;
+  --accent-success-hover: #047857;
+  --accent-success-text: #047857;
+  --accent-now: #E11D48;
+  --accent-now-text: #BE123C;
+  --accent-warning: #D97706;
+  --accent-warning-text: #B45309;
+  --accent-danger: #DC2626;
+  --accent-danger-hover: #B91C1C;
+  --accent-danger-text: #B91C1C;
+  --backdrop-scrim: rgba(15, 23, 42, 0.45);
+
+  /* shadcn/ui semantic mappings */
+  --background: var(--bg-canvas);
+  --foreground: var(--text-primary);
+  --card: var(--bg-surface);
+  --card-foreground: var(--text-primary);
+  --popover: var(--bg-surface);
+  --popover-foreground: var(--text-primary);
+  --primary: var(--accent-primary);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--bg-elevated);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--bg-elevated);
+  --muted-foreground: var(--text-muted);
+  --accent: var(--bg-elevated);
+  --accent-foreground: var(--text-primary);
+  --destructive: var(--accent-danger);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--border-subtle);
+  --input: var(--border-subtle);
+  --ring: var(--accent-primary);
+  --radius: 0.75rem;
+}
+
+.dark {
+  /* VYORA Focused Studio — Dark Mode (Neutral Graphite) */
+  --bg-canvas: #0F1115;
+  --bg-surface: #16181D;
+  --bg-elevated: #1F2229;
+  --border-subtle: #262A33;
+  --border-strong: #3E4452;
+
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3AF;
+  --text-muted: #6B7280;
+
+  --accent-primary: #6366F1;
+  --accent-primary-hover: #818CF8;
+  --accent-primary-text: #C7D2FE;
+  --accent-success: #10B981;
+  --accent-success-hover: #34D399;
+  --accent-success-text: #6EE7B7;
+  --accent-now: #F43F5E;
+  --accent-now-text: #FDA4AF;
+  --accent-warning: #F59E0B;
+  --accent-warning-text: #FCD34D;
+  --accent-danger: #EF4444;
+  --accent-danger-hover: #DC2626;
+  --accent-danger-text: #FCA5A5;
+  --backdrop-scrim: rgba(0, 0, 0, 0.72);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-subtle: var(--border-subtle);
+  --color-strong: var(--border-strong);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    border-color: var(--border-subtle);
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+}
